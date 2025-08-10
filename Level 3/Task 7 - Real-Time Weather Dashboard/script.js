@@ -1,14 +1,12 @@
 const API_KEY = "92794355666c2a72068cca29d6128a86"; // Replace with your API key
 const BASE_URL = "https://api.openweathermap.org/data/2.5/weather";
 
-// ====== DOM ELEMENTS ======
 const searchInput = document.getElementById("searchInput");
 const searchBtn = document.getElementById("searchBtn");
 const geoBtn = document.getElementById("geoBtn");
 const statusEl = document.getElementById("status");
 const citiesContainer = document.getElementById("citiesContainer");
 
-// ====== FUNCTIONS ======
 function showStatus(message, isError = false) {
   statusEl.textContent = message;
   statusEl.classList.remove("hidden");
@@ -68,7 +66,6 @@ function renderCityCard(data) {
   citiesContainer.appendChild(card);
 }
 
-// ====== EVENT LISTENERS ======
 searchBtn.addEventListener("click", () => {
   loadCityByName(searchInput.value.trim());
 });

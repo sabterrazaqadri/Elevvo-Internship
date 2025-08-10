@@ -40,7 +40,7 @@ body {
   display: flex;
   gap: 8px;
   align-items: center;
-  flex-wrap: wrap; /* ✅ Makes controls wrap on small screens */
+  flex-wrap: wrap;
 }
 
 .controls input {
@@ -48,7 +48,7 @@ body {
   border-radius: 8px;
   border: 1px solid #e5e7eb;
   min-width: 200px;
-  flex: 1 1 auto; /* ✅ Allows input to shrink */
+  flex: 1 1 auto; 
 }
 
 .controls button {
@@ -168,7 +168,6 @@ footer {
   text-align: center;
 }
 
-/* ✅ Mobile adjustments */
 @media (max-width: 600px) {
   .top {
     flex-direction: column;
