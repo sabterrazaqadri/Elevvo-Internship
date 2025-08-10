@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Blog</title>
+  <link rel="stylesheet" href="style.css?v=3" />
+</head>
+<body>
+  <header>
+    <h1>Sabter's Blog</h1>
+  </header>
+
+  <section class="filters">
+    <input type="text" id="searchInput" placeholder="Search posts..." />
+    <select id="categoryFilter">
+      <option value="All">All</option>
+      <option value="Tech">Tech</option>
+      <option value="Travel">Travel</option>
+      <option value="Food">Food</option>
+    </select>
+  </section>
+
+  <main id="blogPostsContainer"></main>
+
+  <div class="pagination">
+    <button id="prevPage">Previous</button>
+    <span id="pageNumber">1</span>
+    <button id="nextPage">Next</button>
+  </div>
+
+  <footer>
+    <p>© 2025 Sabter Iqbal</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
